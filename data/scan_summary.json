@@ -3,15 +3,15 @@
   "release": "3.1",
   "universe": "NIFTY 50",
   "architecture": "Frozen 80-point scoring model",
-  "generated_at": "2026-12-03T13:42:09+00:00",
+  "generated_at": "2026-12-04T19:50:40+00:00",
   "summary": {
     "stocks_scanned": 49,
     "successful_scans": 49,
-    "total_production_structures": 258,
+    "total_production_structures": 259,
     "active_flags": 13,
     "breakouts": 95,
     "highest_structure_score": 25,
-    "scan_time_seconds": 8.13
+    "scan_time_seconds": 11.43
   },
   "scan_log": [
     {
@@ -65,7 +65,7 @@
     {
       "Symbol": "INFY",
       "Rows": 496,
-      "Pivots": 26,
+      "Pivots": 27,
       "Poles": 6,
       "Flags": 6,
       "Status": "OK"
@@ -90,8 +90,8 @@
       "Symbol": "M&M",
       "Rows": 496,
       "Pivots": 34,
-      "Poles": 9,
-      "Flags": 9,
+      "Poles": 10,
+      "Flags": 10,
       "Status": "OK"
     },
     {
@@ -137,7 +137,7 @@
     {
       "Symbol": "BAJFINANCE",
       "Rows": 496,
-      "Pivots": 26,
+      "Pivots": 25,
       "Poles": 4,
       "Flags": 4,
       "Status": "OK"
@@ -209,7 +209,7 @@
     {
       "Symbol": "HCLTECH",
       "Rows": 496,
-      "Pivots": 26,
+      "Pivots": 27,
       "Poles": 5,
       "Flags": 5,
       "Status": "OK"
@@ -369,7 +369,7 @@
     {
       "Symbol": "TECHM",
       "Rows": 496,
-      "Pivots": 24,
+      "Pivots": 25,
       "Poles": 6,
       "Flags": 6,
       "Status": "OK"
@@ -401,7 +401,7 @@
     {
       "Symbol": "WIPRO",
       "Rows": 496,
-      "Pivots": 21,
+      "Pivots": 22,
       "Poles": 4,
       "Flags": 4,
       "Status": "OK"

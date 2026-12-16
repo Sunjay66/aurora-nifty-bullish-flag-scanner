@@ -3,7 +3,7 @@
   "release": "3.1",
   "universe": "NIFTY 50",
   "architecture": "Frozen 80-point scoring model",
-  "generated_at": "2026-12-16T05:09:34+00:00",
+  "generated_at": "2026-12-16T20:23:36+00:00",
   "summary": {
     "stocks_scanned": 49,
     "successful_scans": 49,
@@ -11,7 +11,7 @@
     "active_flags": 19,
     "breakouts": 98,
     "highest_structure_score": 25,
-    "scan_time_seconds": 13.7
+    "scan_time_seconds": 16.06
   },
   "scan_log": [
     {
@@ -120,7 +120,7 @@
     },
     {
       "Symbol": "ASIANPAINT",
-      "Rows": 495,
+      "Rows": 496,
       "Pivots": 21,
       "Poles": 6,
       "Flags": 6,
@@ -128,7 +128,7 @@
     },
     {
       "Symbol": "BAJAJ-AUTO",
-      "Rows": 495,
+      "Rows": 496,
       "Pivots": 28,
       "Poles": 8,
       "Flags": 8,
@@ -136,7 +136,7 @@
     },
     {
       "Symbol": "BAJFINANCE",
-      "Rows": 495,
+      "Rows": 496,
       "Pivots": 26,
       "Poles": 5,
       "Flags": 5,
@@ -176,7 +176,7 @@
     },
     {
       "Symbol": "DRREDDY",
-      "Rows": 495,
+      "Rows": 496,
       "Pivots": 28,
       "Poles": 6,
       "Flags": 6,
@@ -200,7 +200,7 @@
     },
     {
       "Symbol": "GRASIM",
-      "Rows": 495,
+      "Rows": 496,
       "Pivots": 26,
       "Poles": 7,
       "Flags": 7,
@@ -248,7 +248,7 @@
     },
     {
       "Symbol": "INDIGO",
-      "Rows": 495,
+      "Rows": 496,
       "Pivots": 32,
       "Poles": 7,
       "Flags": 7,
@@ -280,7 +280,7 @@
     },
     {
       "Symbol": "MAXHEALTH",
-      "Rows": 495,
+      "Rows": 496,
       "Pivots": 22,
       "Poles": 3,
       "Flags": 3,
@@ -296,7 +296,7 @@
     },
     {
       "Symbol": "NESTLEIND",
-      "Rows": 495,
+      "Rows": 496,
       "Pivots": 29,
       "Poles": 7,
       "Flags": 7,
@@ -320,7 +320,7 @@
     },
     {
       "Symbol": "SBILIFE",
-      "Rows": 495,
+      "Rows": 496,
       "Pivots": 31,
       "Poles": 3,
       "Flags": 3,
@@ -352,7 +352,7 @@
     },
     {
       "Symbol": "TATACONSUM",
-      "Rows": 495,
+      "Rows": 496,
       "Pivots": 21,
       "Poles": 4,
       "Flags": 4,

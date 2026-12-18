@@ -3,15 +3,15 @@
   "release": "3.1",
   "universe": "NIFTY 50",
   "architecture": "Frozen 80-point scoring model",
-  "generated_at": "2026-12-17T17:17:08+00:00",
+  "generated_at": "2026-12-18T16:52:53+00:00",
   "summary": {
     "stocks_scanned": 49,
     "successful_scans": 49,
-    "total_production_structures": 263,
+    "total_production_structures": 262,
     "active_flags": 18,
-    "breakouts": 99,
+    "breakouts": 98,
     "highest_structure_score": 25,
-    "scan_time_seconds": 10.92
+    "scan_time_seconds": 14.72
   },
   "scan_log": [
     {
@@ -81,9 +81,9 @@
     {
       "Symbol": "KOTAKBANK",
       "Rows": 496,
-      "Pivots": 24,
-      "Poles": 5,
-      "Flags": 5,
+      "Pivots": 25,
+      "Poles": 4,
+      "Flags": 4,
       "Status": "OK"
     },
     {
@@ -97,7 +97,7 @@
     {
       "Symbol": "ADANIENT",
       "Rows": 496,
-      "Pivots": 25,
+      "Pivots": 24,
       "Poles": 8,
       "Flags": 8,
       "Status": "OK"
@@ -129,7 +129,7 @@
     {
       "Symbol": "BAJAJ-AUTO",
       "Rows": 496,
-      "Pivots": 28,
+      "Pivots": 29,
       "Poles": 8,
       "Flags": 8,
       "Status": "OK"
@@ -161,7 +161,7 @@
     {
       "Symbol": "CIPLA",
       "Rows": 496,
-      "Pivots": 30,
+      "Pivots": 29,
       "Poles": 6,
       "Flags": 6,
       "Status": "OK"

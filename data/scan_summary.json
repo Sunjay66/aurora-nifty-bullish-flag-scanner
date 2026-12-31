@@ -3,21 +3,21 @@
   "release": "3.1",
   "universe": "NIFTY 50",
   "architecture": "Frozen 80-point scoring model",
-  "generated_at": "2026-12-30T18:39:26+00:00",
+  "generated_at": "2026-12-31T18:56:05+00:00",
   "summary": {
     "stocks_scanned": 49,
     "successful_scans": 49,
-    "total_production_structures": 266,
+    "total_production_structures": 265,
     "active_flags": 28,
-    "breakouts": 93,
+    "breakouts": 92,
     "highest_structure_score": 25,
-    "scan_time_seconds": 8.16
+    "scan_time_seconds": 10.94
   },
   "scan_log": [
     {
       "Symbol": "HDFCBANK",
       "Rows": 496,
-      "Pivots": 28,
+      "Pivots": 27,
       "Poles": 7,
       "Flags": 7,
       "Status": "OK"
@@ -57,7 +57,7 @@
     {
       "Symbol": "SBIN",
       "Rows": 496,
-      "Pivots": 24,
+      "Pivots": 23,
       "Poles": 4,
       "Flags": 4,
       "Status": "OK"
@@ -65,7 +65,7 @@
     {
       "Symbol": "INFY",
       "Rows": 496,
-      "Pivots": 27,
+      "Pivots": 26,
       "Poles": 7,
       "Flags": 7,
       "Status": "OK"
@@ -81,7 +81,7 @@
     {
       "Symbol": "KOTAKBANK",
       "Rows": 496,
-      "Pivots": 24,
+      "Pivots": 23,
       "Poles": 4,
       "Flags": 4,
       "Status": "OK"
@@ -89,7 +89,7 @@
     {
       "Symbol": "M&M",
       "Rows": 496,
-      "Pivots": 33,
+      "Pivots": 34,
       "Poles": 10,
       "Flags": 10,
       "Status": "OK"
@@ -169,7 +169,7 @@
     {
       "Symbol": "COALINDIA",
       "Rows": 496,
-      "Pivots": 29,
+      "Pivots": 28,
       "Poles": 6,
       "Flags": 6,
       "Status": "OK"
@@ -201,15 +201,15 @@
     {
       "Symbol": "GRASIM",
       "Rows": 496,
-      "Pivots": 27,
-      "Poles": 7,
-      "Flags": 7,
+      "Pivots": 26,
+      "Poles": 6,
+      "Flags": 6,
       "Status": "OK"
     },
     {
       "Symbol": "HCLTECH",
       "Rows": 496,
-      "Pivots": 27,
+      "Pivots": 26,
       "Poles": 6,
       "Flags": 6,
       "Status": "OK"
@@ -225,7 +225,7 @@
     {
       "Symbol": "HINDALCO",
       "Rows": 496,
-      "Pivots": 25,
+      "Pivots": 24,
       "Poles": 3,
       "Flags": 3,
       "Status": "OK"
@@ -289,7 +289,7 @@
     {
       "Symbol": "NTPC",
       "Rows": 496,
-      "Pivots": 29,
+      "Pivots": 28,
       "Poles": 3,
       "Flags": 3,
       "Status": "OK"
@@ -345,7 +345,7 @@
     {
       "Symbol": "TCS",
       "Rows": 496,
-      "Pivots": 25,
+      "Pivots": 24,
       "Poles": 5,
       "Flags": 5,
       "Status": "OK"
@@ -361,7 +361,7 @@
     {
       "Symbol": "TATASTEEL",
       "Rows": 496,
-      "Pivots": 23,
+      "Pivots": 22,
       "Poles": 2,
       "Flags": 2,
       "Status": "OK"
@@ -385,7 +385,7 @@
     {
       "Symbol": "TRENT",
       "Rows": 496,
-      "Pivots": 27,
+      "Pivots": 28,
       "Poles": 9,
       "Flags": 9,
       "Status": "OK"
